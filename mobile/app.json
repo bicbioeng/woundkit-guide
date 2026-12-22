@@ -1,0 +1,57 @@
+{
+  "expo": {
+    "name": "BurnGuard",
+    "slug": "burnguard",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "icon": "./assets/icon.png",
+    "userInterfaceStyle": "light",
+    "scheme": "burnguard",
+    "splash": {
+      "image": "./assets/splash-icon.png",
+      "resizeMode": "contain",
+      "backgroundColor": "#eef4f3"
+    },
+    "ios": {
+      "bundleIdentifier": "com.siddhantgy.burnguard",
+      "buildNumber": "1",
+      "supportsTablet": false,
+      "infoPlist": {
+        "NSCameraUsageDescription": "BurnGuard uses the camera to photograph the wound and your first-aid kit so it can give you care steps.",
+        "NSPhotoLibraryUsageDescription": "BurnGuard lets you choose an existing photo of the wound or your first-aid kit.",
+        "ITSAppUsesNonExemptEncryption": false
+      }
+    },
+    "android": {
+      "package": "com.siddhantgy.burnguard",
+      "versionCode": 1,
+      "adaptiveIcon": {
+        "foregroundImage": "./assets/adaptive-icon.png",
+        "backgroundColor": "#1d6b73"
+      },
+      "permissions": [
+        "CAMERA",
+        "POST_NOTIFICATIONS"
+      ]
+    },
+    "web": {
+      "favicon": "./assets/favicon.png"
+    },
+    "plugins": [
+      "expo-font",
+      [
+        "expo-image-picker",
+        {
+          "cameraPermission": "BurnGuard uses the camera to photograph the wound and your first-aid kit so it can give you care steps.",
+          "photosPermission": "BurnGuard lets you choose an existing photo of the wound or your first-aid kit."
+        }
+      ],
+      [
+        "expo-notifications",
+        {
+          "color": "#1d6b73"
+        }
+      ]
+    ]
+  }
+}

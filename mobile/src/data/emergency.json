@@ -1,0 +1,50 @@
+{
+ "plan": {
+  "summary": "This wound may need emergency care. Call 911 (or your local emergency number) now.",
+  "steps": [
+   {
+    "title": "Call for help",
+    "action": "seek_care",
+    "item_ids": [],
+    "caution": "",
+    "timer_seconds": 0,
+    "instruction": "Call 911 or your local emergency number now, or have someone else call."
+   },
+   {
+    "title": "Press firmly",
+    "action": "pressure",
+    "item_ids": [],
+    "caution": "",
+    "timer_seconds": 0,
+    "instruction": "If it is bleeding, press a clean pad or cloth firmly on the wound and do not lift it to check."
+   },
+   {
+    "title": "Add, don't remove",
+    "action": "pressure",
+    "item_ids": [],
+    "caution": "",
+    "timer_seconds": 0,
+    "instruction": "If blood soaks through, put another pad on top and keep pressing."
+   },
+   {
+    "title": "Leave objects in",
+    "action": "other",
+    "item_ids": [],
+    "caution": "",
+    "timer_seconds": 0,
+    "instruction": "If something is stuck in the wound, do not pull it out. Pad around it."
+   },
+   {
+    "title": "Keep them still",
+    "action": "monitor",
+    "item_ids": [],
+    "caution": "",
+    "timer_seconds": 0,
+    "instruction": "Keep the person lying still and warm until help arrives."
+   }
+  ],
+  "missing_items": [],
+  "watch_for": []
+ },
+ "disclaimer": "This is general first-aid guidance, not a diagnosis or medical advice. If you are unsure or the wound gets worse, contact a healthcare provider. In an emergency, call 911 (or your local emergency number)."
+}

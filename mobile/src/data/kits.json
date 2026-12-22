@@ -1,0 +1,462 @@
+{
+ "pocket": {
+  "name": "Pocket kit",
+  "short": "Pocket kit",
+  "level": "basic",
+  "for": "Small cuts, scrapes, blisters and splinters",
+  "approx_cost_usd": "10-15",
+  "items": [
+   {
+    "id": "pocket.1",
+    "name": "Nitrile gloves",
+    "category": "gloves",
+    "count_text": "2 pairs",
+    "img": "gloves",
+    "bbox": null,
+    "from_kit": "pocket"
+   },
+   {
+    "id": "pocket.2",
+    "name": "Adhesive bandages, assorted",
+    "category": "adhesive_bandage",
+    "count_text": "10",
+    "img": "adhesive-bandages",
+    "bbox": null,
+    "from_kit": "pocket"
+   },
+   {
+    "id": "pocket.3",
+    "name": "Antiseptic wipes",
+    "category": "antiseptic",
+    "count_text": "5",
+    "img": "antiseptic-wipes",
+    "bbox": null,
+    "from_kit": "pocket"
+   },
+   {
+    "id": "pocket.4",
+    "name": "Antibiotic ointment packets",
+    "category": "ointment",
+    "count_text": "5",
+    "img": "ointment",
+    "bbox": null,
+    "from_kit": "pocket"
+   },
+   {
+    "id": "pocket.5",
+    "name": "Sterile gauze pads 2x2 and 4x4 in",
+    "category": "gauze",
+    "count_text": "4",
+    "img": "gauze-pads",
+    "bbox": null,
+    "from_kit": "pocket"
+   },
+   {
+    "id": "pocket.6",
+    "name": "Medical tape, small roll",
+    "category": "tape",
+    "count_text": "1",
+    "img": "tape",
+    "bbox": null,
+    "from_kit": "pocket"
+   },
+   {
+    "id": "pocket.7",
+    "name": "Fine-tip tweezers",
+    "category": "tweezers",
+    "count_text": "1",
+    "img": "tweezers",
+    "bbox": null,
+    "from_kit": "pocket"
+   }
+  ]
+ },
+ "home": {
+  "name": "Home kit (Red Cross list)",
+  "short": "Home kit",
+  "level": "basic",
+  "for": "Everyday household injuries; based on the Red Cross family-of-four list",
+  "approx_cost_usd": "30-45",
+  "items": [
+   {
+    "id": "home.1",
+    "name": "Non-latex gloves (large)",
+    "category": "gloves",
+    "count_text": "2 pairs",
+    "img": "gloves",
+    "bbox": null,
+    "from_kit": "home"
+   },
+   {
+    "id": "home.2",
+    "name": "Absorbent compress dressings 5x9 in",
+    "category": "trauma_pad",
+    "count_text": "2",
+    "img": "compress-dressing",
+    "bbox": null,
+    "from_kit": "home"
+   },
+   {
+    "id": "home.3",
+    "name": "Adhesive bandages, assorted",
+    "category": "adhesive_bandage",
+    "count_text": "25",
+    "img": "adhesive-bandages",
+    "bbox": null,
+    "from_kit": "home"
+   },
+   {
+    "id": "home.4",
+    "name": "Adhesive cloth tape 10 yd x 1 in",
+    "category": "tape",
+    "count_text": "1",
+    "img": "tape",
+    "bbox": null,
+    "from_kit": "home"
+   },
+   {
+    "id": "home.5",
+    "name": "Antibiotic ointment packets",
+    "category": "ointment",
+    "count_text": "5",
+    "img": "ointment",
+    "bbox": null,
+    "from_kit": "home"
+   },
+   {
+    "id": "home.6",
+    "name": "Antiseptic wipe packets",
+    "category": "antiseptic",
+    "count_text": "5",
+    "img": "antiseptic-wipes",
+    "bbox": null,
+    "from_kit": "home"
+   },
+   {
+    "id": "home.7",
+    "name": "Sterile gauze pads 3x3 in and 4x4 in",
+    "category": "gauze",
+    "count_text": "5 + 5",
+    "img": "gauze-pads",
+    "bbox": null,
+    "from_kit": "home"
+   },
+   {
+    "id": "home.8",
+    "name": "Roller bandage 3 in and 4 in",
+    "category": "roller_bandage",
+    "count_text": "2",
+    "img": "roller-bandage",
+    "bbox": null,
+    "from_kit": "home"
+   },
+   {
+    "id": "home.9",
+    "name": "Triangular bandages",
+    "category": "triangular_bandage",
+    "count_text": "2",
+    "img": "triangular-bandage",
+    "bbox": null,
+    "from_kit": "home"
+   },
+   {
+    "id": "home.10",
+    "name": "Instant cold compress",
+    "category": "cold_pack",
+    "count_text": "1",
+    "img": "cold-pack",
+    "bbox": null,
+    "from_kit": "home"
+   },
+   {
+    "id": "home.11",
+    "name": "Tweezers",
+    "category": "tweezers",
+    "count_text": "1",
+    "img": "tweezers",
+    "bbox": null,
+    "from_kit": "home"
+   },
+   {
+    "id": "home.12",
+    "name": "Emergency (foil) blanket",
+    "category": "other",
+    "count_text": "1",
+    "img": "foil-blanket",
+    "bbox": null,
+    "from_kit": "home"
+   }
+  ]
+ },
+ "advanced": {
+  "name": "Advanced wound & burn kit",
+  "short": "Advanced kit",
+  "level": "advanced",
+  "for": "Deeper cuts, punctures, bites, burns, sprains; outdoors or far from care (adds Class B-style items to the home kit)",
+  "approx_cost_usd": "70-110",
+  "includes": "home",
+  "items": [
+   {
+    "id": "home.1",
+    "name": "Non-latex gloves (large)",
+    "category": "gloves",
+    "count_text": "2 pairs",
+    "img": "gloves",
+    "bbox": null,
+    "from_kit": "home"
+   },
+   {
+    "id": "home.2",
+    "name": "Absorbent compress dressings 5x9 in",
+    "category": "trauma_pad",
+    "count_text": "2",
+    "img": "compress-dressing",
+    "bbox": null,
+    "from_kit": "home"
+   },
+   {
+    "id": "home.3",
+    "name": "Adhesive bandages, assorted",
+    "category": "adhesive_bandage",
+    "count_text": "25",
+    "img": "adhesive-bandages",
+    "bbox": null,
+    "from_kit": "home"
+   },
+   {
+    "id": "home.4",
+    "name": "Adhesive cloth tape 10 yd x 1 in",
+    "category": "tape",
+    "count_text": "1",
+    "img": "tape",
+    "bbox": null,
+    "from_kit": "home"
+   },
+   {
+    "id": "home.5",
+    "name": "Antibiotic ointment packets",
+    "category": "ointment",
+    "count_text": "5",
+    "img": "ointment",
+    "bbox": null,
+    "from_kit": "home"
+   },
+   {
+    "id": "home.6",
+    "name": "Antiseptic wipe packets",
+    "category": "antiseptic",
+    "count_text": "5",
+    "img": "antiseptic-wipes",
+    "bbox": null,
+    "from_kit": "home"
+   },
+   {
+    "id": "home.7",
+    "name": "Sterile gauze pads 3x3 in and 4x4 in",
+    "category": "gauze",
+    "count_text": "5 + 5",
+    "img": "gauze-pads",
+    "bbox": null,
+    "from_kit": "home"
+   },
+   {
+    "id": "home.8",
+    "name": "Roller bandage 3 in and 4 in",
+    "category": "roller_bandage",
+    "count_text": "2",
+    "img": "roller-bandage",
+    "bbox": null,
+    "from_kit": "home"
+   },
+   {
+    "id": "home.9",
+    "name": "Triangular bandages",
+    "category": "triangular_bandage",
+    "count_text": "2",
+    "img": "triangular-bandage",
+    "bbox": null,
+    "from_kit": "home"
+   },
+   {
+    "id": "home.10",
+    "name": "Instant cold compress",
+    "category": "cold_pack",
+    "count_text": "1",
+    "img": "cold-pack",
+    "bbox": null,
+    "from_kit": "home"
+   },
+   {
+    "id": "home.11",
+    "name": "Tweezers",
+    "category": "tweezers",
+    "count_text": "1",
+    "img": "tweezers",
+    "bbox": null,
+    "from_kit": "home"
+   },
+   {
+    "id": "home.12",
+    "name": "Emergency (foil) blanket",
+    "category": "other",
+    "count_text": "1",
+    "img": "foil-blanket",
+    "bbox": null,
+    "from_kit": "home"
+   },
+   {
+    "id": "advanced.1",
+    "name": "Sterile saline + irrigation syringe",
+    "category": "saline_or_wash",
+    "count_text": "2 + 1",
+    "img": "saline",
+    "bbox": null,
+    "from_kit": "advanced"
+   },
+   {
+    "id": "advanced.2",
+    "name": "Wound closure strips (butterfly)",
+    "category": "butterfly_closure",
+    "count_text": "10",
+    "img": "closure-strips",
+    "bbox": null,
+    "from_kit": "advanced"
+   },
+   {
+    "id": "advanced.3",
+    "name": "Non-stick sterile pads",
+    "category": "non_stick_pad",
+    "count_text": "6",
+    "img": "nonstick-pad",
+    "bbox": null,
+    "from_kit": "advanced"
+   },
+   {
+    "id": "advanced.4",
+    "name": "Burn gel packets / hydrogel burn dressing",
+    "category": "burn_gel",
+    "count_text": "4 + 1",
+    "img": "burn-gel",
+    "bbox": null,
+    "from_kit": "advanced"
+   },
+   {
+    "id": "advanced.5",
+    "name": "Elastic wrap 3 in",
+    "category": "elastic_bandage",
+    "count_text": "1",
+    "img": "elastic-wrap",
+    "bbox": null,
+    "from_kit": "advanced"
+   },
+   {
+    "id": "advanced.6",
+    "name": "Trauma shears",
+    "category": "scissors",
+    "count_text": "1",
+    "img": "trauma-shears",
+    "bbox": null,
+    "from_kit": "advanced"
+   },
+   {
+    "id": "advanced.7",
+    "name": "Aluminum finger splint (or SAM splint)",
+    "category": "other",
+    "count_text": "1",
+    "img": "splint",
+    "bbox": null,
+    "from_kit": "advanced"
+   },
+   {
+    "id": "advanced.8",
+    "name": "Eye pad",
+    "category": "other",
+    "count_text": "2",
+    "img": "eye-pad",
+    "bbox": null,
+    "from_kit": "advanced"
+   }
+  ]
+ },
+ "bleeding_control": {
+  "name": "Bleeding-control kit (STOP THE BLEED style)",
+  "short": "Bleeding-control kit",
+  "level": "advanced",
+  "for": "Life-threatening bleeding from an arm or leg while waiting for EMS. Take a STOP THE BLEED class before relying on it.",
+  "approx_cost_usd": "60-120",
+  "items": [
+   {
+    "id": "bleeding_control.1",
+    "name": "Nitrile gloves",
+    "category": "gloves",
+    "count_text": "2 pairs",
+    "img": "gloves",
+    "bbox": null,
+    "from_kit": "bleeding_control"
+   },
+   {
+    "id": "bleeding_control.2",
+    "name": "Windlass tourniquet (CAT, SOF-T or SAM XT)",
+    "category": "tourniquet",
+    "count_text": "1",
+    "img": "tourniquet",
+    "bbox": null,
+    "from_kit": "bleeding_control"
+   },
+   {
+    "id": "bleeding_control.3",
+    "name": "Compressed (Z-fold) gauze for wound packing",
+    "category": "gauze",
+    "count_text": "2",
+    "img": "compressed-gauze",
+    "bbox": null,
+    "from_kit": "bleeding_control"
+   },
+   {
+    "id": "bleeding_control.4",
+    "name": "Hemostatic gauze (QuikClot, Celox or ChitoGauze)",
+    "category": "gauze",
+    "count_text": "1",
+    "img": "hemostatic-gauze",
+    "bbox": null,
+    "from_kit": "bleeding_control"
+   },
+   {
+    "id": "bleeding_control.5",
+    "name": "Emergency pressure dressing 4-6 in (Israeli-type)",
+    "category": "trauma_pad",
+    "count_text": "1",
+    "img": "pressure-dressing",
+    "bbox": null,
+    "from_kit": "bleeding_control"
+   },
+   {
+    "id": "bleeding_control.6",
+    "name": "Trauma shears",
+    "category": "scissors",
+    "count_text": "1",
+    "img": "trauma-shears",
+    "bbox": null,
+    "from_kit": "bleeding_control"
+   },
+   {
+    "id": "bleeding_control.7",
+    "name": "Emergency (foil) blanket",
+    "category": "other",
+    "count_text": "1",
+    "img": "foil-blanket",
+    "bbox": null,
+    "from_kit": "bleeding_control"
+   },
+   {
+    "id": "bleeding_control.8",
+    "name": "Permanent marker (to note tourniquet time)",
+    "category": "other",
+    "count_text": "1",
+    "img": "marker",
+    "bbox": null,
+    "from_kit": "bleeding_control"
+   }
+  ]
+ }
+}

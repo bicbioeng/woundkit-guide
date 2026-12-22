@@ -1,0 +1,8 @@
+.env
+__pycache__/
+.pytest_cache/
+mobile/node_modules/
+mobile/dist-web/
+mobile/.expo/
+dist/
+*.zip

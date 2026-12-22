@@ -1,0 +1,25 @@
+# One-click deploy on Render (render.com): New > Blueprint > pick this repo.
+# Use EITHER an Anthropic key OR AWS Bedrock (e.g. a lab's Bedrock access). Leave the others empty.
+services:
+  - type: web
+    name: burnguard
+    runtime: docker
+    plan: free          # $0; sleeps when idle (first visit takes ~1 min to wake)
+    healthCheckPath: /health
+    envVars:
+      - key: WOUNDKIT_PROVIDER   # "bedrock" or "anthropic"
+        sync: false
+      - key: WOUNDKIT_MODEL      # Bedrock: the model ID your account enabled
+        sync: false
+      - key: AWS_REGION          # Bedrock only, e.g. us-east-1
+        sync: false
+      - key: AWS_BEARER_TOKEN_BEDROCK   # Bedrock API key (or use the two AWS keys below)
+        sync: false
+      - key: AWS_ACCESS_KEY_ID
+        sync: false
+      - key: AWS_SECRET_ACCESS_KEY
+        sync: false
+      - key: ANTHROPIC_API_KEY   # only if not using Bedrock
+        sync: false
+      - key: RATE_PER_HOUR
+        value: "20"

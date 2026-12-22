@@ -1,0 +1,26 @@
+{
+ "wash_hands": {
+  "what": "Photo: wash hands",
+  "author": "Edward Jenner",
+  "license": "Pexels License",
+  "page": "https://www.pexels.com/photo/4031825/"
+ },
+ "gloves": {
+  "what": "Photo: gloves",
+  "author": "Callum Hilton",
+  "license": "Pexels License",
+  "page": "https://www.pexels.com/photo/7856682/"
+ },
+ "wrap": {
+  "what": "Photo: wrap",
+  "author": "cottonbro studio",
+  "license": "Pexels License",
+  "page": "https://www.pexels.com/photo/5721552/"
+ },
+ "cover": {
+  "what": "Photo: cover",
+  "author": "RDNE Stock project",
+  "license": "Pexels License",
+  "page": "https://www.pexels.com/photo/6519904/"
+ }
+}
